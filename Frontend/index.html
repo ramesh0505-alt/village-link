@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VillageLink | Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top premium-nav bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <span class="fw-bold text-dark font-serif fs-4">VillageLink.</span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link px-3" href="index.html">Home</a></li>
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link px-3 dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Explore</a>
+            <ul class="dropdown-menu border-0 shadow">
+              <li><a class="dropdown-item py-2" href="explore.html">Overview</a></li>
+              <li><a class="dropdown-item py-2" href="businesses.html">Businesses</a></li>
+              <li><a class="dropdown-item py-2" href="places.html">Places</a></li>
+              <li><a class="dropdown-item py-2" href="services.html">Services</a></li>
+              <li><a class="dropdown-item py-2" href="events.html">Events</a></li>
+              <li><a class="dropdown-item py-2" href="notices.html">Notices</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link px-3 dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Village</a>
+            <ul class="dropdown-menu border-0 shadow">
+              <li><a class="dropdown-item py-2" href="village.html">About Village</a></li>
+              <li><a class="dropdown-item py-2" href="facilities.html">Facilities</a></li>
+              <li><a class="dropdown-item py-2" href="governance.html">Governance</a></li>
+              <li><a class="dropdown-item py-2" href="education.html">Education</a></li>
+              <li><a class="dropdown-item py-2" href="health.html">Health</a></li>
+              <li><a class="dropdown-item py-2" href="transport.html">Transport</a></li>
+              <li><a class="dropdown-item py-2" href="agriculture.html">Agriculture</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link px-3 dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Community</a>
+            <ul class="dropdown-menu border-0 shadow">
+              <li><a class="dropdown-item py-2" href="community.html">Community Updates</a></li>
+              <li><a class="dropdown-item py-2" href="gallery.html">Gallery</a></li>
+              <li><a class="dropdown-item py-2" href="complaints.html">Complaints</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link px-3" href="jobs.html">Jobs</a></li>
+        </ul>
+        <div class="d-flex align-items-center mt-3 mt-lg-0">
+          <a href="search.html" class="text-dark me-4 fs-5"><i class="fas fa-search"></i></a>
+          <a href="emergency.html" class="btn btn-outline-danger fw-bold rounded-0 px-4">Emergency</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-section position-relative bg-light overflow-hidden">
+    <div class="container h-100 position-relative" style="z-index:2;">
+      <div class="row h-100 align-items-center">
+        <div class="col-lg-6 py-5 py-lg-0">
+          <span class="text-primary text-uppercase tracking-wider fw-bold small mb-3 d-block">VANUKURU • PENAMALURU • KRISHNA</span>
+          <h1 class="font-serif fw-bold text-dark mb-4 display-3" style="letter-spacing:-0.03em; line-height:1.1;">Vanukuru, connected.</h1>
+          <p class="lead text-secondary mb-5" style="max-width:450px;">Discover local businesses, useful services, important places, events, jobs and community information about Vanukuru.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="explore.html" class="btn btn-primary rounded-0 px-5 py-3 fw-bold tracking-wider text-uppercase">Explore Vanukuru</a>
+            <a href="services.html" class="btn btn-outline-dark rounded-0 px-5 py-3 fw-bold tracking-wider text-uppercase">Find Local Services</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-bg d-none d-lg-block position-absolute top-0 end-0 h-100" style="width: 50%;">
+      <img src="images/village-hero.jpg" alt="Vanukuru Village" class="w-100 h-100" style="object-fit:cover;">
+    </div>
+  </section>
+
+  <!-- SEARCH BANNER -->
+  <section class="py-4 bg-primary text-white">
+    <div class="container">
+      <div class="row align-items-center justify-content-center">
+        <div class="col-lg-8 text-center">
+          <h4 class="font-serif mb-3">What are you looking for?</h4>
+          <form action="search.html" method="GET" class="d-flex shadow-sm">
+            <input type="text" name="q" class="form-control form-control-lg border-0 rounded-0 px-4" placeholder="Search businesses, services, places, jobs..." required>
+            <button type="submit" class="btn btn-dark rounded-0 px-4 px-md-5 fw-bold"><i class="fas fa-search me-2"></i> Search</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISCOVER AROUND YOU -->
+  <section class="py-section-lg bg-offwhite">
+    <div class="container">
+      <div class="mb-5">
+        <span class="text-accent text-uppercase tracking-wider fw-bold small mb-2 d-block">Explore VillageLink</span>
+        <h2 class="font-serif display-5 fw-bold text-dark">Discover Around You</h2>
+      </div>
+      
+      <div class="row g-4">
+        <!-- Large Featured Business Area -->
+        <div class="col-lg-6">
+          <a href="businesses.html" class="text-decoration-none d-block h-100">
+            <div class="position-relative h-100 overflow-hidden" style="min-height: 400px; background: #000;">
+              <img src="images/service_demo.jpg" alt="Businesses" class="w-100 h-100 opacity-75" style="object-fit:cover; position:absolute; top:0; left:0; transition: transform 0.5s;">
+              <div class="position-absolute bottom-0 start-0 p-5 w-100" style="background: linear-gradient(transparent, rgba(0,0,0,0.9));">
+                <h3 class="font-serif text-white mb-2 fs-2">Local Businesses</h3>
+                <p class="text-white-50 mb-0 fs-5">Find shops, restaurants and commerce.</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        
+        <div class="col-lg-6 d-flex flex-column gap-4">
+          <a href="services.html" class="text-decoration-none d-block flex-grow-1 bg-white p-4 p-md-5 hover-lift border">
+            <div class="d-flex justify-content-between align-items-center h-100">
+              <div>
+                <h4 class="font-serif text-dark mb-2 fs-3">Essential Services</h4>
+                <p class="text-secondary mb-0">Healthcare, transport, repair & more.</p>
+              </div>
+              <i class="fas fa-arrow-right text-primary fs-3"></i>
+            </div>
+          </a>
+          <a href="places.html" class="text-decoration-none d-block flex-grow-1 bg-white p-4 p-md-5 hover-lift border">
+            <div class="d-flex justify-content-between align-items-center h-100">
+              <div>
+                <h4 class="font-serif text-dark mb-2 fs-3">Important Places</h4>
+                <p class="text-secondary mb-0">Schools, temples, health centres.</p>
+              </div>
+              <i class="fas fa-arrow-right text-primary fs-3"></i>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VANUKURU AT A GLANCE -->
+  <section class="py-5 bg-dark text-white">
+    <div class="container py-4">
+      <h2 class="font-serif fw-bold text-center mb-5">Vanukuru at a Glance</h2>
+      <div class="row g-4 text-center">
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="fw-bold text-primary mb-1">876 ha</h3>
+          <p class="small text-white-50 text-uppercase tracking-wider mb-0">Approx. Area</p>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="fw-bold text-primary mb-1">6,625</h3>
+          <p class="small text-white-50 text-uppercase tracking-wider mb-0">Population<br><span class="opacity-50" style="font-size: 10px;">Census 2011 / Ref Data</span></p>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="fw-bold text-primary mb-1">1,862</h3>
+          <p class="small text-white-50 text-uppercase tracking-wider mb-0">Households<br><span class="opacity-50" style="font-size: 10px;">Census 2011 / Ref Data</span></p>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="fw-bold text-primary mb-1">19 m</h3>
+          <p class="small text-white-50 text-uppercase tracking-wider mb-0">Approx. Elevation</p>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="fw-bold text-primary mb-1">12 km</h3>
+          <p class="small text-white-50 text-uppercase tracking-wider mb-0">From Vijayawada</p>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="fw-bold text-primary mb-1">589506</h3>
+          <p class="small text-white-50 text-uppercase tracking-wider mb-0">Village Code</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VILLAGE STORY -->
+  <section class="py-section-lg bg-white">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-5 mb-lg-0 pe-lg-5">
+          <img src="images/about_village.jpg" alt="Vanukuru Village" class="w-100" style="height:550px; object-fit:cover;">
+        </div>
+        <div class="col-lg-5">
+          <span class="text-primary text-uppercase tracking-wider fw-bold small mb-3 d-block">Welcome to Vanukuru</span>
+          <h2 class="font-serif display-5 fw-bold text-dark mb-4" style="line-height:1.2;">Vanukuru, connected.</h2>
+          <p class="lead text-secondary mb-4">Vanukuru is a village in Penamaluru Mandal of Krishna District, Andhra Pradesh. Its location near Vijayawada connects village life with the wider urban and regional economy while retaining a strong local community character.</p>
+          <p class="lead text-secondary mb-5">VillageLink brings local information together so residents and visitors can discover businesses, services, places, opportunities and important village information from one place.</p>
+          <a href="village.html" class="btn btn-outline-dark rounded-0 px-5 py-3 fw-bold tracking-wider text-uppercase">About Vanukuru</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT'S HAPPENING (COMBINED NOTICES/EVENTS/COMMUNITY) -->
+  <section class="py-section-lg bg-offwhite" id="home-whats-happening" style="display:none;">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end mb-5 border-bottom pb-4">
+        <h2 class="font-serif display-5 fw-bold text-dark mb-0">What's Happening</h2>
+        <a href="community.html" class="text-dark fw-bold text-decoration-none d-none d-md-block">View Community Board</a>
+      </div>
+      <div class="row" id="happening-container">
+        <!-- JS Injected -->
+      </div>
+    </div>
+  </section>
+
+  <!-- OPPORTUNITIES (JOBS) -->
+  <section class="py-section-lg bg-white" id="home-opportunities" style="display:none;">
+    <div class="container">
+      <div class="mb-5 text-center">
+        <h2 class="font-serif display-5 fw-bold text-dark">Local Opportunities</h2>
+        <p class="text-secondary">Find jobs and activities near you.</p>
+      </div>
+      <div id="jobs-container" class="border-top">
+        <!-- JS Injected Rows -->
+      </div>
+      <div class="text-center mt-5">
+        <a href="jobs.html" class="btn btn-outline-dark rounded-0 px-5 py-3 fw-bold tracking-wider text-uppercase">View All Jobs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMERGENCY -->
+  <section class="py-section-lg bg-dark text-white" id="home-emergency" style="display:none;">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="font-serif display-5 fw-bold text-white mb-3">Need Help?</h2>
+        <p class="lead text-secondary">Important contacts, when every second matters.</p>
+      </div>
+      <div class="row g-4 justify-content-center" id="emergency-container">
+        <!-- JS Injected -->
+      </div>
+    </div>
+  </section>
+
+  <!-- VILLAGE VISUALS -->
+  <section class="py-section-lg bg-white">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="font-serif display-5 fw-bold text-dark">Life Around Our Village</h2>
+      </div>
+      <div class="gallery-wrapper" id="home-gallery">
+        <!-- Pure CSS Grid Masonry -->
+        <div class="gallery-item large"><img src="images/traditional-village-celebration.jpg" alt="Culture"></div>
+        <div class="gallery-item"><img src="images/events_demo.jpg" alt="Event"></div>
+        <div class="gallery-item"><img src="images/health_demo.jpg" alt="Health"></div>
+        <div class="gallery-item"><img src="images/festival_demo.jpg" alt="Festival"></div>
+        <div class="gallery-item large"><img src="images/village_vertical_demo.jpg" alt="Vertical" style="object-position:top;"></div>
+      </div>
+      <div class="text-center mt-5">
+        <a href="gallery.html" class="text-dark fw-bold text-decoration-none border-bottom border-dark pb-1">View Full Gallery &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark text-light py-5 mt-auto">
+    <div class="container py-4">
+      <div class="row border-bottom border-secondary pb-5 mb-4">
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <h3 class="font-serif text-white mb-3">VillageLink.</h3>
+          <p class="text-white-50 mb-1 fst-italic">"Your village, connected."</p>
+          <p class="text-secondary mb-4" style="max-width: 300px;">VillageLink is a digital community information project created to make useful information about Vanukuru easier to discover.</p>
+        </div>
+        <div class="col-6 col-md-2 mb-4 mb-md-0">
+          <h6 class="text-uppercase tracking-wider fw-bold mb-4" style="font-size:0.8rem; color:#A0AEC0;">Explore</h6>
+          <ul class="list-unstyled footer-links">
+            <li><a href="businesses.html">Businesses</a></li>
+            <li><a href="places.html">Places</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="jobs.html">Jobs</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-2 mb-4 mb-md-0">
+          <h6 class="text-uppercase tracking-wider fw-bold mb-4" style="font-size:0.8rem; color:#A0AEC0;">Village</h6>
+          <ul class="list-unstyled footer-links">
+            <li><a href="village.html">About Village</a></li>
+            <li><a href="facilities.html">Facilities</a></li>
+            <li><a href="governance.html">Governance</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="health.html">Health</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6 class="text-uppercase tracking-wider fw-bold mb-4" style="font-size:0.8rem; color:#A0AEC0;">Community</h6>
+          <ul class="list-unstyled footer-links">
+            <li><a href="community.html">Updates</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="complaints.html">Complaints</a></li>
+            <li><a href="notices.html">Notices</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6 class="text-uppercase tracking-wider fw-bold mb-4" style="font-size:0.8rem; color:#A0AEC0;">Support</h6>
+          <ul class="list-unstyled footer-links">
+            <li><a href="emergency.html" class="text-danger fw-bold">Emergency</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="text-center text-secondary small">
+        &copy; 2026 VillageLink &mdash; Vanukuru Community Information Project
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
