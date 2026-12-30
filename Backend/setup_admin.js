@@ -1,23 +1,43 @@
-const mysql = require('mysql2');
-const db = mysql.createConnection({ host: 'localhost', user: 'root', password: 'root', database: 'villagelink' });
+const db = require("./db");
+const { hashPassword } = require("./auth");
+
+const adminUser = process.env.ADMIN_USERNAME;
+const adminPass = process.env.ADMIN_PASSWORD;
+
+if (!adminUser || !adminPass) {
+    console.error("Set ADMIN_USERNAME and ADMIN_PASSWORD in .env before running setup_admin.js.");
+    process.exit(1);
+}
+
+const passwordHash = hashPassword(adminPass);
 
 const queries = [
     `CREATE TABLE IF NOT EXISTS admins (
         id INT AUTO_INCREMENT PRIMARY KEY,
         username VARCHAR(255) NOT NULL UNIQUE,
-        password VARCHAR(255) NOT NULL
+        password_hash VARCHAR(255) NOT NULL,
+        created_at DATETIME DEFAULT CURRENT_TIMESTAMP
     );`,
-    `INSERT IGNORE INTO admins (username, password) VALUES ('admin', 'admin123');`
+    {
+        sql: `INSERT INTO admins (username, password_hash) VALUES (?, ?)
+              ON DUPLICATE KEY UPDATE password_hash = VALUES(password_hash);`,
+        params: [adminUser, passwordHash]
+    }
 ];
 
-db.connect(err => {
-    if (err) throw err;
-    let completed = 0;
-    queries.forEach(q => {
-        db.query(q, (err) => {
-            if (err) console.error(err);
-            completed++;
-            if (completed === queries.length) process.exit();
-        });
-    });
+async function run() {
+    for (const q of queries) {
+        if (typeof q === "string") {
+            await db.promise().query(q);
+        } else {
+            await db.promise().query(q.sql, q.params);
+        }
+    }
+    console.log(`Admin account "${adminUser}" provisioned with scrypt password hash.`);
+    await db.end();
+}
+
+run().catch((err) => {
+    console.error("Failed to setup admin:", err.message);
+    process.exit(1);
 });

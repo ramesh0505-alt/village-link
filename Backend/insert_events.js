@@ -1,10 +1,4 @@
-const mysql = require('mysql2');
-const db = mysql.createConnection({
-    host: 'localhost',
-    user: 'root',
-    password: 'root',
-    database: 'villagelink'
-});
+const db = require("./db");
 
 const queries = [
     `DROP TABLE IF EXISTS events;`,
@@ -23,25 +17,15 @@ const queries = [
     ;`
 ];
 
-db.connect(err => {
-    if (err) throw err;
-    let completed = 0;
-    
-    // Execute sequentially
-    const runNext = () => {
-        if (completed >= queries.length) {
-            process.exit();
-            return;
-        }
-        
-        db.query(queries[completed], (err) => {
-            if (err) {
-                console.error(err);
-                process.exit(1);
-            }
-            completed++;
-            runNext();
-        });
-    };
-    runNext();
+async function run() {
+    for (const q of queries) {
+        await db.promise().query(q);
+    }
+    console.log("Events seeded successfully.");
+    await db.end();
+}
+
+run().catch((err) => {
+    console.error("Failed to insert events:", err.message);
+    process.exit(1);
 });

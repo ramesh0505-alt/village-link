@@ -1,10 +1,4 @@
-const mysql = require('mysql2');
-const db = mysql.createConnection({
-    host: 'localhost',
-    user: 'root',
-    password: 'root',
-    database: 'villagelink'
-});
+const db = require("./db");
 
 const queries = [
     `CREATE TABLE IF NOT EXISTS notices (
@@ -33,14 +27,15 @@ const queries = [
     ;`
 ];
 
-db.connect(err => {
-    if (err) throw err;
-    let completed = 0;
-    queries.forEach((q, index) => {
-        db.query(q, (err) => {
-            if (err) console.error(err);
-            completed++;
-            if (completed === queries.length) process.exit();
-        });
-    });
+async function run() {
+    for (const q of queries) {
+        await db.promise().query(q);
+    }
+    console.log("Notices seeded successfully.");
+    await db.end();
+}
+
+run().catch((err) => {
+    console.error("Failed to insert notices:", err.message);
+    process.exit(1);
 });
